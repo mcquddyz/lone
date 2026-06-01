@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Financing | Lone Star Solar</title>
+
+<meta name="description"
+content="Explore financing options for your solar installation with Lone Star Solar.">
+<meta property="og:title"
+content="LONE STAR SOLAR SERVICES LLC">
+
+<meta property="og:description"
+content="Powering Texas with intelligent solar energy solutions.">
+
+<meta property="og:image"
+content="https://lonestarsolar.com/assets/images/hero.png">
+
+<meta property="og:url"
+content="https://lonestarsolar.com">
+
+<meta property="og:type"
+content="website">
+
+<link rel="icon"
+href="assets/images/favicon.png">
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- AOS -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- Swiper -->
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+rel="stylesheet">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+
+<style>
+
+body{
+font-family:'Inter',sans-serif;
+background:#0F172A;
+color:white;
+}
+
+.glass{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,0.1);
+}
+
+.gradient-text{
+    background: linear-gradient(90deg,#22c55e,#84cc16);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+.navbar-glass{
+  backdrop-filter: blur(20px);
+  background: rgba(2,6,23,.7);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+
+
+</style>
+
+</head>
+<body>
+
+<!-- Content Here -->
+
+<nav
+class="fixed top-0 w-full z-50 glass navbar-glass">
+
+<div class="container mx-auto px-6">
+
+<div class="flex items-center justify-between h-20">
+
+<a href="index.html" class="text-2xl font-bold">
+LONE STAR SOLAR
+</a>
+
+<div class="hidden lg:flex gap-8">
+
+<a href="index.html" class="hover:text-green-400">Home</a>
+<a href="about.html" class="hover:text-green-400">About</a>
+<a href="services.html" class="hover:text-green-400">Services</a>
+<a href="projects.html" class="hover:text-green-400">Projects</a>
+<a href="financing.html" class="hover:text-green-400">Financing</a>
+<a href="contact.html" class="hover:text-green-400">Contact</a>
+
+</div>
+
+<!-- Mobile Menu Button -->
+<button
+id="menuBtn"
+class="lg:hidden text-2xl">
+
+<i class="fas fa-bars"></i>
+
+</button>
+
+<a href="financing.html"
+class="hidden lg:block bg-green-500 px-6 py-3 rounded-full font-semibold hover:bg-green-600">
+
+Get Free Quote
+
+</a>
+
+</div>
+
+</div>
+</nav>
+
+<!-- Mobile Menu -->
+<div
+id="mobileMenu"
+class="hidden fixed top-20 left-0 w-full bg-slate-950 border-t border-slate-800 z-40">
+
+<div class="flex flex-col p-6 space-y-5">
+
+<a href="index.html" class="hover:text-green-400">Home</a>
+<a href="about.html" class="hover:text-green-400">About</a>
+<a href="services.html" class="hover:text-green-400">Services</a>
+<a href="projects.html" class="hover:text-green-400">Projects</a>
+<a href="financing.html" class="hover:text-green-400">Financing</a>
+<a href="contact.html" class="hover:text-green-400">Contact</a>
+
+<a href="financing.html"
+class="bg-green-500 text-center py-3 rounded-xl mt-4">
+
+Get Free Quote
+
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- FINANCING HERO -->
+<section class="relative pt-40 pb-32 overflow-hidden">
+<div class="absolute inset-0">
+<img src="assets/images/financing-hero.png" alt="Solar Financing" class="w-full h-full objectcover">
+<div class="absolute inset-0 bg-slate-950/80"></div>
+</div>
+<div class="container mx-auto px-6 relative z-10 text-center">
+<p class="text-green-400 uppercase tracking-[4px] mb-4"> Affordable Solar Financing </p>
+<h1 class="text-5xl lg:text-7xl font-black mb-8"> Flexible Solar Financing Solutions </h1>
+<p class="text-xl text-slate-300 max-w-4xl mx-auto mb-10"> Make the switch to clean energy with affordable
+financing options designed for homeowners and businesses across Texas. </p>
+<div class="flex flex-wrap justify-center gap-4">
+<a href="contact.html" class="bg-green-500 px-8 py-4 rounded-full font-bold hover:bg-green-600"> Get Free
+Quote </a>
+<a href="#calculator" class="glass px-8 py-4 rounded-full font-bold"> Calculate Savings </a>
+</div>
+</div>
+</section>
+<!-- FINANCING OPTIONS -->
+<section class="py-32">
+<div class="container mx-auto px-6">
+<div class="text-center mb-20">
+<p class="text-green-400 uppercase tracking-[4px] mb-4"> Financing Options </p>
+1
+<h2 class="text-5xl font-black"> Choose The Right Financing Plan </h2>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="glass p-8 rounded-[32px]
+hover:-translate-y-2
+hover:border-green-500/30
+transition-all duration-500">
+<h3 class="text-2xl font-bold mb-4"> Solar Loan </h3>
+<p class="text-slate-400"> Own your solar system with affordable monthly payments and long-term savings.
+</p>
+</div>
+<div class="glass p-8 rounded-[32px]
+hover:-translate-y-2
+hover:border-green-500/30
+transition-all duration-500">
+<h3 class="text-2xl font-bold mb-4"> Cash Purchase </h3>
+<p class="text-slate-400"> Maximize your return on investment by purchasing your solar system outright. </
+p>
+</div>
+<div class="glass p-8 rounded-[32px]
+hover:-translate-y-2
+hover:border-green-500/30
+transition-all duration-500">
+<h3 class="text-2xl font-bold mb-4"> Solar Lease </h3>
+<p class="text-slate-400"> Enjoy solar benefits with predictable monthly payments and no large upfront
+costs. </p>
+</div>
+<div class="glass p-8 rounded-[32px]
+hover:-translate-y-2
+hover:border-green-500/30
+transition-all duration-500">
+<h3 class="text-2xl font-bold mb-4"> Commercial Financing </h3>
+<p class="text-slate-400"> Customized funding solutions for commercial and industrial solar projects. </p>
+</div>
+</div>
+</div>
+
+</section>
+<!-- SAVINGS CALCULATOR -->
+<section id="calculator" class="py-32 bg-slate-900">
+<div class="container mx-auto px-6">
+<div class="text-center mb-20">
+<p class="text-green-400 uppercase tracking-[4px] mb-4"> Savings Calculator </p>
+<h2 class="text-5xl font-black"> Estimate Your Solar Savings </h2>
+</div>
+<div class="grid lg:grid-cols-2 gap-12">
+<div class="glass p-10 rounded-3xl">
+<form class="space-y-6">
+<div>
+<label class="block mb-2"> Monthly Utility Bill </label>
+<input type="number" placeholder="$250" class="w-full bg-slate-800 border border-slate-700 rounded-xl
+p-4">
+</div>
+<div>
+<label class="block mb-2"> Property Type </label>
+<select class="w-full bg-slate-800 border border-slate-700 rounded-xl p-4">
+<option>Residential</option> <option>Commercial</option> <option>Industrial</option>
+</select>
+</div>
+<div>
+
+<label class="block mb-2"> System Size </label>
+<select class="w-full bg-slate-800 border border-slate-700 rounded-xl p-4">
+<option>5kW</option> <option>10kW</option> <option>25kW</option> <option>50kW+</option>
+</select>
+</div>
+<div>
+<label class="block mb-2"> Years of Ownership </label>
+<input type="number" placeholder="20" class="w-full bg-slate-800 border border-slate-700 rounded-xl
+p-4">
+</div>
+<button type="button" class="w-full bg-green-500 py-4 rounded-xl font-bold">
+Calculate Savings
+</button>
+</form>
+</div>
+<div class="grid grid-cols-2 gap-6">
+<div class="glass p-8 rounded-[32px]
+hover:-translate-y-2
+hover:border-green-500/30
+transition-all duration-500 text-center">
+<h3 class="text-4xl font-black text-green-400"> $2,400 </h3>
+<p class="mt-3"> Estimated Annual Savings </p>
+</div>
+<div class="glass p-8 rounded-[32px]
+hover:-translate-y-2
+hover:border-green-500/30
+transition-all duration-500 text-center">
+<h3 class="text-4xl font-black text-green-400"> 30% </h3>
+<p class="mt-3"> Federal Tax Credit </p>
+
+</div>
+<div class="glass p-8 rounded-[32px]
+hover:-translate-y-2
+hover:border-green-500/30
+transition-all duration-500 text-center">
+<h3 class="text-4xl font-black text-green-400"> $48,000 </h3>
+<p class="mt-3"> 20-Year Savings </p>
+</div>
+<div class="glass p-8 rounded-[32px]
+hover:-translate-y-2
+hover:border-green-500/30
+transition-all duration-500 text-center">
+<h3 class="text-4xl font-black text-green-400"> 120 Tons </h3>
+<p class="mt-3"> Carbon Reduction </p>
+</div>
+</div>
+</div>
+<div class="text-center mt-12">
+<a href="contact.html" class="bg-green-500 px-8 py-4 rounded-full font-bold hover:bg-green-600">
+Request Detailed Proposal
+</a>
+</div>
+</div>
+</section>
+
+<section class="py-10 border-y border-white/10">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="grid grid-cols-2 md:grid-cols-5 gap-8 text-center">
+
+<div>NABCEP Certified</div>
+<div>Licensed & Insured</div>
+<div>25 Year Warranty</div>
+<div>Texas Based</div>
+<div>24/7 Monitoring</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer class="bg-slate-950 border-t border-slate-800">
+
+  <!-- Newsletter Section -->
+  <div class="border-b border-slate-800">
+
+    <div class="max-w-7xl mx-auto px-6 py-16">
+
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+
+        <div>
+          <h2 class="text-4xl font-bold mb-4">
+            Stay Updated With Solar Insights
+          </h2>
+
+          <p class="text-slate-400">
+            Get renewable energy updates, solar incentives,
+            tax credits, and industry news delivered directly
+            to your inbox.
+          </p>
+        </div>
+
+        <form class="flex flex-col md:flex-row gap-4">
+
+          <input
+            type="email"
+            placeholder="Enter your email address"
+            class="flex-1 px-6 py-4 rounded-xl bg-slate-900 border border-slate-700">
+
+          <button
+            class="bg-green-500 hover:bg-green-600 px-8 py-4 rounded-xl font-semibold">
+
+            Subscribe
+
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Main Footer -->
+  <div class="max-w-7xl mx-auto px-6 py-20">
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-12">
+
+      <!-- Company -->
+      <div>
+
+        <h3 class="text-2xl font-bold mb-6">
+          LONE STAR SOLAR
+        </h3>
+
+        <p class="text-slate-400 leading-relaxed mb-6">
+
+          Delivering residential, commercial,
+          industrial solar systems, battery storage,
+          and EV charging solutions across Texas.
+
+        </p>
+
+        <div class="flex gap-4">
+
+          <a href="#" class="text-xl hover:text-green-400">
+            <i class="fab fa-facebook"></i>
+          </a>
+
+          <a href="#" class="text-xl hover:text-green-400">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <a href="#" class="text-xl hover:text-green-400">
+            <i class="fab fa-linkedin"></i>
+          </a>
+
+          <a href="#" class="text-xl hover:text-green-400">
+            <i class="fab fa-youtube"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- Services -->
+      <div>
+
+        <h4 class="font-bold text-lg mb-6">
+          Services
+        </h4>
+
+        <ul class="space-y-3 text-slate-400">
+
+          <li><a href="#">Residential Solar</a></li>
+          <li><a href="#">Commercial Solar</a></li>
+          <li><a href="#">Industrial Solar</a></li>
+          <li><a href="#">Battery Storage</a></li>
+          <li><a href="#">EV Charging</a></li>
+
+        </ul>
+
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+
+        <h4 class="font-bold text-lg mb-6">
+          Quick Links
+        </h4>
+
+        <ul class="space-y-3 text-slate-400">
+
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="financing.html">Financing</a></li>
+          <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+      </div>
+
+      <!-- Certifications -->
+      <div>
+
+        <h4 class="font-bold text-lg mb-6">
+          Certifications
+        </h4>
+
+        <ul class="space-y-3 text-slate-400">
+
+          <li>NABCEP Certified</li>
+          <li>Licensed & Insured</li>
+          <li>Texas Energy Approved</li>
+          <li>Commercial Solar Experts</li>
+
+        </ul>
+
+      </div>
+
+      <!-- Contact -->
+      <div>
+
+        <h4 class="font-bold text-lg mb-6">
+          Contact
+        </h4>
+
+        <ul class="space-y-4 text-slate-400">
+
+          <li>
+            Houston, Texas
+          </li>
+
+          <li>
+            +1 (985) 730-8770
+          </li>
+
+          <li>
+            info@lonestarsolartx.com
+          </li>
+
+          <li>
+            Mon - Fri: 8AM - 6PM
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  
+
+  <!-- Bottom Bar -->
+  <div class="border-t border-slate-800">
+
+    <div class="max-w-7xl mx-auto px-6 py-6">
+
+      <div class="flex flex-col md:flex-row justify-between gap-4">
+
+        <p class="text-slate-500 text-sm">
+          © 2026 LONE STAR SOLAR SERVICES LLC.
+          All Rights Reserved.
+        </p>
+
+        <div class="flex gap-6 text-sm text-slate-500">
+
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+<button
+id="topBtn"
+class="fixed bottom-24 right-6 hidden bg-blue-500 w-14 h-14 rounded-full">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="assets/JS/app.js"></script>
+
+
+</body>
+</html>
